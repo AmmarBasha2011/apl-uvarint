@@ -1,0 +1,20 @@
+{
+  "name": "uvarint",
+  "package": "uvarint",
+  "version": "1.0.0",
+  "title": "مكتبة uvarint للغة APL",
+  "description": "مكتبة uvarint للغة APL. كلمات عربية للغة APL تلف حزمة uvarint.",
+  "entry": "uvarint_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "uvarint"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "uvarint"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-uvarint"
+}
